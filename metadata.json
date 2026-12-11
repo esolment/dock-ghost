@@ -1,0 +1,7 @@
+{
+  "uuid": "dock-ghost@local",
+  "name": "Dock Ghost",
+  "description": "Press or hold Alt: dock becomes faint and click-through",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.dock-ghost"
+}

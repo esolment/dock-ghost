@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.dock-ghost"
+          path="/org/gnome/shell/extensions/dock-ghost/">
+    <key name="mode" type="s">
+      <choices>
+        <choice value="hold"/>
+        <choice value="toggle"/>
+      </choices>
+      <default>'hold'</default>
+      <summary>Activation mode</summary>
+      <description>hold: ghost while Alt is held. toggle: a quick Alt tap switches ghost mode on or off.</description>
+    </key>
+    <key name="ghost-opacity" type="i">
+      <range min="0" max="100"/>
+      <default>6</default>
+      <summary>Dock opacity in ghost mode, percent</summary>
+    </key>
+    <key name="tap-timeout" type="i">
+      <range min="50" max="2000"/>
+      <default>300</default>
+      <summary>Maximum Alt press duration that counts as a tap, ms</summary>
+    </key>
+  </schema>
+</schemalist>
